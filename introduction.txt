@@ -3,5 +3,4 @@ Course Name: Software Development 1
 Name       : Naimul Haque Chowdhury
 Id         : C251003
 Section    : 3BM
-Semester   : Third 
-  
+Semester   : Third
